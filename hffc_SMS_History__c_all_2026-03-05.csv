@@ -1,0 +1,30 @@
+Field API Name,Label,Type,Value
+CreatedById,Created By ID,[User],00590000005SE67AAG
+CreatedDate,Created Date,"datetime, required",2026-03-05T10:44:14.000+0000
+Delivery_Error_Message__c,Delivery Error Message,textarea (1000),038 MSG_DOES_NOT_MATCH_TEMPLATE
+Delivery_Status__c,Delivery Status,"picklist (255), restricted",Undelivered
+External_ID__c,External ID,"string (255), external id, unique",3db2064e-7088-4875-8609-4d0a6e461073
+Id,Record ID,"id (18), required",aFFBi0000000jpxOAA
+IsDeleted,Deleted,"boolean, required",FALSE
+LastActivityDate,Last Activity Date,date,
+LastModifiedById,Last Modified By ID,[User],00590000005SE67AAG
+LastModifiedDate,Last Modified Date,"datetime, required",2026-03-05T10:44:14.000+0000
+LastReferencedDate,Last Referenced Date,datetime,2026-03-05T11:04:53.000+0000
+LastViewedDate,Last Viewed Date,datetime,2026-03-05T11:04:53.000+0000
+Message_Credits__c,Message Credits,"double (1, 5)",2
+Message_Type__c,Message Type,"picklist (255), restricted",SMS-Outgoing
+Mobile_Number__c,Mobile Number,phone (40),9999999999
+Name,SMS History Name,"string (80), auto number, required",SMS-20260305-2
+Name__c,Name,string (255),CN-2026-1518336
+Object_Record_ID__c,Object Record ID,string (18),a0bS2000004Qt09IAD
+ObjectType__c,ObjectType,"picklist (255), restricted",Contact
+OwnerId,Owner ID,"[Group, User]",00590000005SE67AAG
+Response__c,Response,textarea (32000),"{""result"":[{""defaultValue"":null,""displayName"":""Allow override of filename via HTTP parameter"",""name"":""AllowOverrideFilename"",""type"":""boolean""}, {""defaultValue"":null,""displayName"":""Duplicate Detection for Outbound"",""name"":""dupDetectOutbound"",""type"":""boolean""}, {""defaultValue"":null,""displayName"":""Duplicate Detection for Inbound"",""name"":""dupDetectInbound"",""type"":""boolean""}, {""defaultValue"":null,""displayName"":""Use tibXML Packaging"",""name"":""tibXMLPublicMsgFormat"",""type"":""boolean""}, {""defaultValue"":null,""displayName"":""Store and Forward Authentication Mode"",""name"":""SFAuthenticationMode"",""type"":""string""}, {""defaultValue"":null,""displayName"":""Store and Forward Authentication Mode Proxy Agent"",""name"":""ProxySFAuthenticationMode"",""type"":""string""} ]}"
+SenderId__c,SenderId,string (6),HFFCIN
+Sent_Status__c,Sent Status,"picklist (255), restricted",Success
+SMS_Sent_On__c,SMS Sent On,datetime,2026-03-05T10:30:00.000+0000
+SMS_Template__c,SMS Template,string (64),7d476618-bf32-49b7-bd5b-378c47e55e3e
+SMSText__c,SMSText,textarea (32000),"Dear Customer, HomeFirst wishes you a very Happy Birthday today! May you have a great year and a wonderful life ahead! Enjoy your day!
+-HomeFirst."
+Source__c,Source,"picklist (255), restricted",System Generated
+SystemModstamp,System Modstamp,"datetime, required",2026-03-05T10:44:14.000+0000

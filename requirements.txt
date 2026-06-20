@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+python-dotenv
+pydantic
+email-validator
+requests
+python-jose[cryptography]
+apscheduler
+redis
+passlib[bcrypt]
+# pip install bcrypt==4.0.1
+# pip install passlib[bcrypt]==1.7.4
+croniter

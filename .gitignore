@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+*.db
+bolt-frontend/
+bolt-frontend.zip
+data-*.csv
+SF Connect Lead.py
+~$*

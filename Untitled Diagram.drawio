@@ -1,0 +1,131 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36" version="29.3.8">
+  <diagram name="Page-1" id="cGz-q3nCkAMf50z7a8bo">
+    <mxGraphModel dx="992" dy="579" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="IXVtSyIikjPeWJAplot_-8" edge="1" parent="1" source="IXVtSyIikjPeWJAplot_-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="IXVtSyIikjPeWJAplot_-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IXVtSyIikjPeWJAplot_-11" connectable="0" parent="IXVtSyIikjPeWJAplot_-8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="REST" vertex="1">
+          <mxGeometry relative="1" x="0.05" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IXVtSyIikjPeWJAplot_-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;ADMIN UI&lt;/b&gt;&lt;div&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;React+Vite&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;Configure and Monitor&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="150" x="260" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="IXVtSyIikjPeWJAplot_-9" edge="1" parent="1" source="IXVtSyIikjPeWJAplot_-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="IXVtSyIikjPeWJAplot_-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IXVtSyIikjPeWJAplot_-10" connectable="0" parent="IXVtSyIikjPeWJAplot_-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="ACTIVE TRIGGER" vertex="1">
+          <mxGeometry relative="1" x="-0.08" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IXVtSyIikjPeWJAplot_-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;FastAPI Backend&lt;/b&gt;&lt;div&gt;&lt;div&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;/auth /triggers /templates /monitoring&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="150" x="260" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="IXVtSyIikjPeWJAplot_-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;div&gt;&lt;b&gt;SalesForce&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;REST+BULK API&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;Data Source+Audit&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="150" x="580" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="IXVtSyIikjPeWJAplot_-12" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.91;exitY=-0.024;exitDx=0;exitDy=0;exitPerimeter=0;entryX=-0.007;entryY=0.399;entryDx=0;entryDy=0;entryPerimeter=0;" target="IXVtSyIikjPeWJAplot_-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="429" y="292" />
+            </Array>
+            <mxPoint x="429.29999999999995" y="340.00000000000006" as="sourcePoint" />
+            <mxPoint x="550" y="292.16" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IXVtSyIikjPeWJAplot_-14" connectable="0" parent="IXVtSyIikjPeWJAplot_-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;font style=&quot;font-size: 8px;&quot;&gt;SOQL/WRITEBACK LOGS&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.5952" y="3" as="geometry">
+            <mxPoint x="84" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IXVtSyIikjPeWJAplot_-16" edge="1" parent="1" source="IXVtSyIikjPeWJAplot_-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="IXVtSyIikjPeWJAplot_-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IXVtSyIikjPeWJAplot_-17" connectable="0" parent="IXVtSyIikjPeWJAplot_-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="SEND SMS" vertex="1">
+          <mxGeometry relative="1" x="-0.1789" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IXVtSyIikjPeWJAplot_-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;div&gt;&lt;b&gt;ORCHESTRATOR WORKER&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;Row Level Locking+Idempotancy&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;Poll-&amp;gt;Fetch-&amp;gt;Dedup-&amp;gt;Render-&amp;gt;Send-&amp;gt;Log&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="230" x="220" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="IXVtSyIikjPeWJAplot_-28" edge="1" parent="1" source="IXVtSyIikjPeWJAplot_-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" target="IXVtSyIikjPeWJAplot_-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="770" y="575" />
+              <mxPoint x="770" y="100" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IXVtSyIikjPeWJAplot_-29" connectable="0" parent="IXVtSyIikjPeWJAplot_-28" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="LOGS/MONITORING" vertex="1">
+          <mxGeometry relative="1" x="0.3347" y="-1" as="geometry">
+            <mxPoint x="-261" y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IXVtSyIikjPeWJAplot_-6" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;Postgres SQL&lt;/b&gt;&lt;div&gt;&lt;font size=&quot;1&quot;&gt;Triggers Logs Templates Sessions&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="170" x="440" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="IXVtSyIikjPeWJAplot_-20" edge="1" parent="1" source="IXVtSyIikjPeWJAplot_-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" target="IXVtSyIikjPeWJAplot_-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IXVtSyIikjPeWJAplot_-21" connectable="0" parent="IXVtSyIikjPeWJAplot_-20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="RESPONSE" vertex="1">
+          <mxGeometry relative="1" x="-0.0679" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IXVtSyIikjPeWJAplot_-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;b&gt;SMS GATEWAY&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;Outbound Delivery to Customers&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="150" x="30" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="IXVtSyIikjPeWJAplot_-13" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="605" y="380" />
+              <mxPoint x="450" y="380" />
+            </Array>
+            <mxPoint x="605" y="340" as="sourcePoint" />
+            <mxPoint x="450" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IXVtSyIikjPeWJAplot_-15" connectable="0" parent="IXVtSyIikjPeWJAplot_-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="RECORDS" vertex="1">
+          <mxGeometry relative="1" x="0.3851" y="1" as="geometry">
+            <mxPoint x="21" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IXVtSyIikjPeWJAplot_-22" edge="1" parent="1" source="IXVtSyIikjPeWJAplot_-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="IXVtSyIikjPeWJAplot_-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IXVtSyIikjPeWJAplot_-24" connectable="0" parent="IXVtSyIikjPeWJAplot_-22" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="LOGS" vertex="1">
+          <mxGeometry relative="1" x="-0.0251" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IXVtSyIikjPeWJAplot_-26" edge="1" parent="1" source="IXVtSyIikjPeWJAplot_-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1.001;entryY=0.844;entryDx=0;entryDy=0;entryPerimeter=0;" target="IXVtSyIikjPeWJAplot_-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IXVtSyIikjPeWJAplot_-27" connectable="0" parent="IXVtSyIikjPeWJAplot_-26" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;ACTIVE TRIGGERS/TEMPLATES&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;/&lt;/font&gt;&lt;span style=&quot;font-size: 9px; background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;DEDUPLICATION&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1126" y="1" as="geometry">
+            <mxPoint x="1" y="44" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IXVtSyIikjPeWJAplot_-30" edge="1" parent="1" source="IXVtSyIikjPeWJAplot_-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0;entryDx=0;entryDy=35;entryPerimeter=0;" target="IXVtSyIikjPeWJAplot_-6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="750" y="240" />
+              <mxPoint x="750" y="555" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IXVtSyIikjPeWJAplot_-31" connectable="0" parent="IXVtSyIikjPeWJAplot_-30" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;TRIGGERS/TEMPLATES&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.7711" y="-1" as="geometry">
+            <mxPoint x="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
